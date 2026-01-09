@@ -1,4 +1,4 @@
-# domain_watch
+# Domain Availability Watcher (domain-watch)
 
 A simple command-line tool to check if a domain (or a list of domains) is available for registration.
 
